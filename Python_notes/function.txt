@@ -1,0 +1,126 @@
+-----------Functions in Python------------
+
+A function in Python is a block of reusable code that performs a
+ specific task. We use functions to avoid writing the same 
+ code again and again.
+
+Python functions are created using the def keyword.
+1. Creating a Simple Function
+
+def hello():  
+  print("Hello World")
+  hello()
+
+
+
+Output:
+Hello World
+
+
+Explanation:
+- def → Used to define a function.
+- hello() → Function name.
+- print() → Executes the statement.
+- hello() → Calls the function.
+
+2. Function with Parameters
+
+Parameters are values passed to a function.
+
+def add(a, b):   
+ print(a + b)
+ add(10, 20)
+
+
+
+Output:
+30
+
+
+3. Function with Return Statement
+The return statement sends a result back from the function.
+def add(a, b):   
+ return a + bresult = add(10, 20)
+ print(result)
+
+
+
+Output:
+30
+
+
+4. Function with User Input
+def add(a, b):  
+  print("Sum =", a + b)
+  x = int(input("Enter first number: "))
+  y = int(input("Enter second number: "))
+  add(x, y)
+
+
+
+Output:
+Enter first number: 10
+Enter second number: 20
+Sum = 30
+
+
+5. Function to Check Even or Odd
+def check(num):  
+  if num % 2 == 0:    
+      print("Even Number")  
+        else:       
+         print("Odd Number")
+         check(10)
+
+
+
+Output:
+Even Number
+
+
+6. Function to Find Square
+def square(num):    return num * numprint(square(5))
+
+
+
+Output:
+25
+
+
+7. Types of Functions in Python
+There are mainly two categories:
+
+1. Built-in Functions: Already available in Python.
+
+Examples:
+- print()
+- input()
+- len()
+- type()
+- max()
+- min()
+- sum()
+2. User-defined Functions: Functions created by programmers using def.
+
+Example:
+def greet():    print("Welcome to Python")greet()
+
+
+
+ Advantages of Functions
+
+1. Code reusability.
+2. Reduces code repetition.
+3. Makes programs easier to understand.
+4. Makes debugging easier.
+5. Improves code organization.
+
+
+---Important Exam Questions :----
+
+1. What is a function in Python?
+2. What is the use of def?
+3. What are parameters and arguments?
+4. What is a return statement?
+5. Difference between built-in and user-defined functions.
+6. What are the advantages of functions?
