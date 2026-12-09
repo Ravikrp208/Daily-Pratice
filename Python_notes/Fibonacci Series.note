@@ -1,0 +1,20 @@
+Python Program: Fibonacci Series
+The Fibonacci Series is a sequence in which each number is the sum of the previous two numbers.
+
+Example: 0, 1, 1, 2, 3, 5, 8, 13, 21
+Simple Python Code
+n = int(input("Enter the number of terms: "))a = 0b = 1for i in range(n):    print(a, end=" ")    c = a + b    a = b    b = c
+
+
+
+Output:
+Enter the number of terms: 7
+0 1 1 2 3 5 8
+
+
+Logic
+1. Initialize a = 0 and b = 1.
+2. Print a.
+3. Add a + b.
+4. Update a and b.
+5. Repeat using the loop.
